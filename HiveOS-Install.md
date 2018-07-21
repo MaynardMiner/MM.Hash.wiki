@@ -32,4 +32,23 @@ Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use bas
 
 Once everything is setup, simple reboot PC, and you are mining!
 
-Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of information I can post, and the space I have to post it. If you want a detailed view of what the miner is doing- Check the "Logs" folder, and open the most recent log. This is a complete background transcript of MM.Hash.
+Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of information I can post, and the space I have to post it. If you want a detailed view of what the miner is doing- Check the "Logs" folder, and open the most recent log. This is a complete background transcript of MM.Hash. I plan to add miniscript that will allow you to open and view background miners, as well as see a profit sheet and miner history. This is first version- I plan to improve immensely.
+
+**PRO-TIPS**
+
+-If you are not using miner or pool: To increase load times, remove them from the CoinPools and Miners-Linux folder respectively.
+
+-USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus.
+
+-GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus.
+
+-Nicehash and MiningPool hub are both supported. See arguments on how to add them to miner- MiningPool hub requires a username and workername. Nicehash requires their wallet, and I reccommend to use the -NiceHash_Fee argument.
+
+-To view miners in background, simply open a new terminal and type:
+
+`screen -r "<TYPE>"`
+
+Type= Devices "NVIDIA1" or "NVIDIA2" etc.
+
+Don't close the window! Use `CTRL-A + D` to detach it, and place it in the background.
+
