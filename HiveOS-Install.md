@@ -26,7 +26,7 @@ The second is Powershell.
 
 **Download Release**
 
-Download latest MM.Hash release, and extract it with either 7zip or unzip to /hive/custom folder.
+Currently there HiveOs version has not been released. I am still working on it. However, you can still try hiveOS version as is by cloning .zip from github, and extract it with either 7zip or unzip to /hive/custom folder.
 
 **Configure Miner**
 
