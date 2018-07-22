@@ -40,7 +40,7 @@ Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use bas
 
 [Argument List ](https://github.com/MaynardMiner/MM.Hash/blob/master/StartMM.Coin_help.txt)
 
-Once everything is setup, on the site- setup a new wallet. Go to the custom miner tab. Type name of miner in the custom name field. Then select your OC profile. All other details are stored directly inside the Miner itself within the MM.Hash.conf folder. Those are the only details you need.
+Once everything is setup, on the site- setup a new wallet. Go to the custom miner tab. Type name of miner in the custom name field (MM.Hash). Then select your OC profile. All other details are stored directly inside the Miner itself within the MM.Hash.conf folder. Those are the only items you need to enter
 
 I am still working on full implementation of stats. You may get errors until fixed, but miner internally runs fine.
 
