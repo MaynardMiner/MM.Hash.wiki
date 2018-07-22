@@ -26,7 +26,10 @@ The second is Powershell.
 
 **Download Release**
 
-Currently there HiveOs version has not been released. I am still working on it. However, you can still try hiveOS version as is by cloning .zip from github, and extract it with either 7zip or unzip to /hive/custom folder. Filename must be MM.Hash! When I release, I will make sure release makes it MM.Hash, but cloning makes it MM.Hash-master. You must change file name to MM.Hash, or stats will not work.
+Currently there HiveOs version has not been released. I am still working on it. However, you can still try hiveOS version as is by cloning from github. It must be in "custom" folder:
+
+`cd /hive/custom`
+`git clone https://github.com/MaynardMiner/MM.Hash.git`
 
 **Configure Miner**
 
