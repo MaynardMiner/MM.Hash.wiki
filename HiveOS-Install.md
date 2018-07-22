@@ -50,6 +50,12 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus.
 
+-Read benchmarking help file. MM.Hash will "turn off" algorithms and coins when it records 0 hashrate during benchmaking. It will also note when timeouts occurs in your backup folder. This is done due to the instability of auto-coin mining.
+
+-I provided individual device arguments for miners who have large rigs. If you are mining with 10+ gpus, you will likely have to use them instead of GPUDevices if you divide your rig.
+
+-Donation is not 1.25% all the time. It is 1.25% daily. This means it switches to donation wallet for a 5 minute interval about every 6.5 hours. It should reset if it hasn't been used for longer than 24 hours.
+
 -Nicehash and MiningPool hub are both supported. See arguments on how to add them to miner- MiningPool hub requires a username and workername. Nicehash requires their wallet, and I reccommend to use the -NiceHash_Fee argument.
 
 -To view miners in background, simply open a new terminal and type:
