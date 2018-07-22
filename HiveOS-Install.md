@@ -29,6 +29,9 @@ The second is Powershell.
 Currently there HiveOs version has not been released. I am still working on it. However, you can still try hiveOS version as is by cloning from github. It must be in "custom" folder:
 
 `cd /hive/custom`
+
+Then enter command:
+
 `git clone https://github.com/MaynardMiner/MM.Hash.git`
 
 **Configure Miner**
