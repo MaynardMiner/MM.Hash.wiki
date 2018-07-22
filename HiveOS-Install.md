@@ -2,7 +2,7 @@
 
 **Partition:**
 
-HiveOS partition is not large enough to use MM.Hash. You will have to extend the partition. MM.Hash uses rough around 1gb of space when all miners are downloaded. Download and install a partition manager to modify the partition to extend it. I recommend using `gparted`
+HiveOS partition is not large enough to use MM.Hash. You will have to extend the partition. MM.Hash uses roughly around 1gb of space when all miners are downloaded. Download and install a partition manager to modify the partition to extend it. I recommend using `gparted`
 
 **IMPORTANT NOTE**
 
