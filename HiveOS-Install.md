@@ -58,7 +58,7 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus.
 
--GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus.
+-GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus. However stats are only recorded by whatever miner NVIDIA1 has open.
 
 -Read benchmarking help file. MM.Hash will "turn off" algorithms and coins when it records 0 hashrate during benchmaking. It will also note when timeouts occurs in your backup folder. This is done due to the instability of auto-coin mining.
 
