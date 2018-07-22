@@ -34,7 +34,9 @@ Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use bas
 
 [Argument List ](https://github.com/MaynardMiner/MM.Hash/blob/master/StartMM.Coin_help.txt)
 
-Once everything is setup, simple reboot PC, and you are mining!
+Once everything is setup, on the site- setup a new wallet. Go to the custom miner tab. Type name of miner in the custom name field. Then select your OC profile. All other details are stored directly inside the Miner itself within the MM.Hash.conf folder. Those are the only details you need.
+
+I am still working on full implementation of stats. You may get errors until fixed.
 
 Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of information I can post, and the space I have to post it. If you want a detailed view of what the miner is doing- Check the "Logs" folder, and open the most recent log. This is a complete background transcript of MM.Hash. I plan to add miniscript that will allow you to open and view background miners, as well as see a profit sheet and miner history. This is first version- I plan to improve immensely.
 
