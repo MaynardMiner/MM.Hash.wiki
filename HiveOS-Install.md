@@ -40,6 +40,10 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 **PRO-TIPS**
 
+-`nautilus` is a great app to navigate through files. I recommend installing.
+
+-`gedit` will allow you to open a text editor to modify files easier for .conf and miners files. I recommend installing.
+
 -If you are not using miner or pool: To increase load times, remove them from the CoinPools and Miners-Linux folder respectively.
 
 -USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus.
