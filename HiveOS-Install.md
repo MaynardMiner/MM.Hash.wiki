@@ -58,7 +58,7 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -Interval is how long the miner waits until switching. The ideal goal is to finish mining around every 5 minutes. That means slower computers should time the amount of time MM.Hash takes to load the database, and then adjust accordingly.
 
--If you are not using miner or pool: To increase load times, remove them from the CoinPools and Miners-Linux folder respectively.
+-If you are not using miner or pool: To decrease load times, remove them from the CoinPools and Miners-Linux folder respectively.
 
 -USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus.
 
