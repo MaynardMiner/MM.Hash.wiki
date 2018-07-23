@@ -34,14 +34,6 @@ Then enter command:
 
 `git clone https://github.com/MaynardMiner/MM.Hash.git`
 
-Confirm it was downloaded correct, and is titled "MM.Hash". Github tends to change file name
-
-`dir`
-
-Should list directory of your custom folder. If file is not "MM.Hash", you can change it by doing the following:
-
-`mv [CurrentFilename] MM.Hash`
-
 MM.Hash and dependencies are now installed correctly.
 
 **Configure Miner**
