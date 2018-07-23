@@ -34,6 +34,16 @@ Then enter command:
 
 `git clone https://github.com/MaynardMiner/MM.Hash.git`
 
+Confirm it was downloaded correct, and is titled "MM.Hash". Github tends to change file name
+
+`dir`
+
+Should list directory of your custom folder. If file is not "MM.Hash", you can change it by doing the following:
+
+`mv [CurrentFilename] MM.Hash`
+
+MM.Hash and dependencies are now installed correctly.
+
 **Configure Miner**
 
 Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use basic settings- you simply just need to add your wallet address, and you are ready to go! Installing an apt such as gedit can assist with this. MM.Hash full argument list is here:
