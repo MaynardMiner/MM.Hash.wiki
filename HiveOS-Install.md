@@ -24,6 +24,8 @@ The second is Powershell.
 
 `sudo apt-get install -y powershell`
 
+[Powershell Install Information For 16.04](https://docs.microsoft.com/powershell/scripting/setup/installing-powershell-core-on-linux?view=powershell-6#ubuntu-1604)
+
 **Download Release**
 
 Currently the HiveOs version has not been released, and is in Beta. I am still working on it. However, you can still try hiveOS version as is by cloning from github. It must be in "custom" folder:
