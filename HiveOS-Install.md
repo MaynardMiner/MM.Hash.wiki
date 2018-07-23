@@ -26,7 +26,7 @@ The second is Powershell.
 
 **Download Release**
 
-Currently the HiveOs version has not been released. I am still working on it. However, you can still try hiveOS version as is by cloning from github. It must be in "custom" folder:
+Currently the HiveOs version has not been released, and is in Beta. I am still working on it. However, you can still try hiveOS version as is by cloning from github. It must be in "custom" folder:
 
 `cd /hive/custom`
 
