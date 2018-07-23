@@ -60,7 +60,7 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -If you are not using miner or pool: To decrease load times, remove them from the CoinPools and Miners-Linux folder respectively.
 
--USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus.
+-USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus (celeron)....It can take up to 3 minutes before switching if you are using all pools and -Auto_Coin feature. I can't fix that- New technology requires newer hardware.
 
 -Currently, my miner does no clear logs. This is because I am beta-testing, and am saving all log data. If you are using miner on a low-memory drive, I would recommend clearing files located in "Logs" folder occasionally. Full release will have rollover feature and clear them automatically.
 
