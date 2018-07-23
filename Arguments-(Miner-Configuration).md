@@ -6,9 +6,7 @@ You must first specify launching the program for UNIX and Windows versions:
 
 UNIX:
 
-`#!/bin/bash
-
-pwsh -command "&.\MM.Coin.ps1`
+`#!/bin/bash pwsh -command "&.\MM.Coin.ps1`
 
 Windows:
 
