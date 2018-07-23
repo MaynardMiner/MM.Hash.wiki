@@ -22,7 +22,7 @@ The second is Powershell.
 
 `sudo apt-get update`
 
-`sudo apt-get install -y powershell-preview`
+`sudo apt-get install -y powershell`
 
 **Download Release**
 
