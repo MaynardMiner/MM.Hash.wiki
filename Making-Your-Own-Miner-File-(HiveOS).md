@@ -2,9 +2,9 @@
 
 There are effectively two versions of miners files- Linux and Windows. I will start with providing an example linux file below, and detailing what each item means, and what needs to set in order for it to work.
 
-           (1)         (2)                    (3)  
+           1         2                    3  
 $Path = ".\Bin\tpruvot-Linux-CCDevices1\ccminer-NVIDIA1"
-                                                 (4)
+                                                 4
 $Uri = "https://github.com/MaynardMiner/MM.Compiled-Miners/releases/download/v1.0/tpruvot-9-1.zip"
           (5)
 $Build = "Zip"
