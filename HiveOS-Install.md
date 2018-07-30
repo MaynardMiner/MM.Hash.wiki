@@ -4,6 +4,14 @@
 
 HiveOS partition is not large enough to use MM.Hash. You will have to extend the partition. MM.Hash uses roughly around 1gb of space when all miners are downloaded. Download and install a partition manager to modify the partition to extend it. I recommend using `gparted`
 
+To install gparted:
+
+`sudo apt-get update`
+
+`sudo apt-get install gparted`
+
+Launching gparted is as simple as typing `gparted`. From there, there is a gui which is relatively easy to use. Select HiveOS partition, select the option to extend it. Then apply your changes.
+
 **IMPORTANT NOTE**
 
 Be sure to NOT use initial emulator window to run apps like `gparted` and `apt` to install/update HiveOS. right click backdrop of HiveOS, and select "Terminal Emulator". Use this window, or you will get error messages involving the display (which is `screen`).
