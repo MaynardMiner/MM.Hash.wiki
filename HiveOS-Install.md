@@ -40,6 +40,10 @@ MM.Hash and dependencies are now installed correctly.
 
 **Configure Miner**
 
+Important note:
+
+You do not have to do Auto-Coin switching. Change -Auto_Coin from Yes to No in configuration file. MM.Hash will operate in legacy mode, using only algorithm switching.
+
 Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use basic settings- you simply just need to add your wallet address, and you are ready to go! Installing an apt such as gedit can assist with this. MM.Hash full argument list is here:
 
 [Argument List ](https://github.com/MaynardMiner/MM.Hash/blob/master/StartMM.Coin_help.txt)
