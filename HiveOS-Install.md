@@ -18,11 +18,11 @@ Be sure to NOT use initial emulator window to run apps like `gparted` and `apt` 
 
 **Setup Dependencies**
 
-MM.Hash requires two further Dependencies. The first is 7zip:
+MM.Hash requires two further Dependencies. The first is 7zip. While in a new terminal emulator window, type:
 
 `sudo apt-get install p7zip-full`
 
-The second is Powershell.
+The second is Powershell. In same window- Type The following line one at a time:
 
 `curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -`
 
