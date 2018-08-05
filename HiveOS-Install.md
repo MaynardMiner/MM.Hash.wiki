@@ -1,4 +1,8 @@
-**To Install On Hive:**
+**Full Install On Hive:**
+
+**Note**
+
+As of version 1.3.1, MM.Hash now installs and sets up and installs its own dependencies. You simply need to load miner into custom wallet. However, if you wish to do it step-by-step, to ensure no issues, below is the old process for installation.
 
 **Partition:**
 
