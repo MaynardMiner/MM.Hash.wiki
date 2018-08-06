@@ -12,7 +12,7 @@ Windows:
 
 `powershell -version 5.0 -noexit -executionpolicy bypass -windowstyle maximized -command "&.\MM.CoinW.ps1`
 
-HIVE
+HIVEOS:
 
 No launch necessary. HiveOS launched program for you.
 
