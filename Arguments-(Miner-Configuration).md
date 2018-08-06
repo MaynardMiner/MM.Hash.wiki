@@ -17,7 +17,7 @@ HIVE
 No launch necessary. HiveOS launched program for you.
 
 The next step is adding your arguments. A full list of arguments is here:
-[MM.Hash Argument List](https://github.com/MaynardMiner/MM.Hash/blob/master/StartMM.Coin_help.txt)
+[MM.Hash Argument List](https://github.com/MaynardMiner/MM.Hash/blob/master/HelpFiles/StartMM.Coin_help.txt)
 
 You add the arguments, then close the "". Here is an example setup, which is the basic setup on Windows:
 
