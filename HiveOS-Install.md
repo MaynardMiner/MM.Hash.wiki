@@ -2,7 +2,7 @@
 
 **Note**
 
-As of version 1.3.1, MM.Hash now installs and sets up and installs its own dependencies. You simply need to load miner into custom wallet. However, if you wish to do it step-by-step, to ensure no issues, below is the old process for installation.
+As of version 1.3.1, MM.Hash now installs and sets up and installs its own dependencies. You simply need to load miner into custom wallet. However, if you wish to do it step-by-step, to ensure no issues, below is the old process for installation. See Readme.
 
 **Partition:**
 
@@ -58,7 +58,7 @@ You do not have to do Auto-Coin switching. Change -Auto_Coin from Yes to No in c
 
 Open MM.Hash.conf file. Edit arguments as necessary. If you want to just use basic settings- you simply just need to add your wallet address, and you are ready to go! Installing an apt such as gedit can assist with this. MM.Hash full argument list is here:
 
-[Argument List ](https://github.com/MaynardMiner/MM.Hash/blob/master/StartMM.Coin_help.txt)
+<a href="https://github.com/MaynardMiner/MM.Hash/blob/master/Help%20Files/StartMM.Coin_help.txt">argument</a>
 
 Once everything is setup, on the site- setup a new wallet. Go to the custom miner tab. Type name of miner in the custom name field (MM.Hash). Then select your OC profile. All other details are stored directly inside the Miner itself within the MM.Hash.conf folder. Those are the only items you need to enter
 
@@ -78,13 +78,11 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus (celeron)....It can take up to 3 minutes before switching if you are using all pools and -Auto_Coin feature. I can't fix that- New technology requires newer hardware.
 
--Currently, my miner does no clear logs. This is because I am beta-testing, and am saving all log data. If you are using miner on a low-memory drive, I would recommend clearing files located in "Logs" folder occasionally. Full release will have rollover feature and clear them automatically.
-
 -GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus. However stats are only recorded by whatever miner NVIDIA1 has open.
 
 -Read benchmarking help file. MM.Hash will "turn off" algorithms and coins when it records 0 hashrate during benchmaking. It will also note when timeouts occurs in your backup folder. This is done due to the instability of auto-coin mining.
 
--I provided individual device arguments for miners who have large rigs. If you are mining with 10+ gpus, you will likely have to use them instead of GPUDevices if you divide your rig.
+-I provided individual device arguments for miners who have large rigs. If you are mining with 10+ gpus, you will likely have to use them instead of GPUDevices if you divide your rig. Older Miners such as Alexis,MSFT,krnlx will not do devices over 10. However, they will do ```GTX1080ti#1```. Claymore will require ```abcde``` for 10,11,12,13,14 gpus respectively. Again, only device group 1 will show on HiveOS.
 
 -Donation is not 1.25% all the time. It is 1.25% daily. This means it switches to donation wallet for a 5 minute interval about every 6.5 hours. It should reset if it hasn't been used for longer than 24 hours.
 
@@ -92,9 +90,5 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -To view miners in background, simply open a new terminal and type:
 
-`screen -r "<TYPE>"`
-
-Type= Devices "NVIDIA1" or "NVIDIA2" etc.
-
-Don't close the window! Use `CTRL-A + D` to detach it, and place it in the background.
+```mine```
 
