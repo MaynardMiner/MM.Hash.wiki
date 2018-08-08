@@ -1,10 +1,10 @@
 In order to maximize performance of MM.Hash within HiveOS, you need to be able to modify/change MM.Hash files and settings. There are two applications that make this easy to do:
 
 ```
-sudo apt-get nautilus
+sudo apt-get install nautilus
 ```
 ```
-sudo apt-get gedit
+sudo apt-get install gedit
 ````
 
 ```nautilus``` is a basic version of a file manager, comparable to Windows File Manager. Running the command in terminal opens a file manager that lets you navigate to /hive/custom/[MM.Hash.Version] to edit miner files easily as if you were working out of a Windows computer. By right clicking on a file, and selecting ```open with > gedit```, you are able to open a simple text based editor that allows you to change or customize files within MM.Hash.
