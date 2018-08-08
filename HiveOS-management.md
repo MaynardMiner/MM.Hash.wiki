@@ -34,4 +34,4 @@ This command allows users to instantly open the LogData screen, which is the scr
 
 Here is an example photo of ```stats``` when correctly set up on site, to give you an idea of MM.Hash's remote capabilities:
 
-![alt text](https://raw.githubusercontent.com/MaynardMiner/MM.Hash/master/Build/Data/Setup.png)
+![alt text](https://raw.githubusercontent.com/MaynardMiner/MM.Hash/master/Build/Data/unknown.png)
