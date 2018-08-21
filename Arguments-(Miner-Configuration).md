@@ -28,6 +28,6 @@ Hive OS
 
 You simple just add arguments to the MM.Hash.conf file. This is example of basic setup:
 
-`-Timeout 1 -GPU_Count1 8 -Benchmark 180 -Delay 1 -RigName1 MMHash -StatsInterval 1 -Currency USD -CoinExchange LTC -Interval 360 -Location US -Auto_Algo Yes -Auto_Coin Yes -PoolName zergpool_coin,zergpool_algo,blockmasters,startpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool -Proxy '' -Type NVIDIA1 -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -PasswordCurrency1 BTC -Donate .5`
+`-Timeout 1 -Benchmark 180 -Delay 1 -RigName1 MMHash -StatsInterval 1 -Currency USD -CoinExchange LTC -Interval 360 -Location US -Auto_Algo Yes -Auto_Coin Yes -PoolName zergpool_coin,zergpool_algo,blockmasters,startpool,ahashpool,blazepool,hashrefinery,phiphipool,zpool -Proxy '' -Type NVIDIA1 -Wallet1 1DRxiWx6yuZfN9hrEJa3BDXWVJ9yyJU36i -PasswordCurrency1 BTC -Donate .5`
 
 Launch is removed. It is just arguments.
