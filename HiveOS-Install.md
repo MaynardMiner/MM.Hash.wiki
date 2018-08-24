@@ -90,19 +90,23 @@ Miner GUI is rough, due to the HIVEOS setup. I was limited in the amount of info
 
 -If you are not using miner or pool: To decrease load times, remove them from the CoinPools and Miners-Linux folder respectively.
 
--USB Hard drive is not recommended for -Auto_Coin switching or multi-device. However, it does work with occasional glitches from slow read/write times. The same goes for slower 2 threaded cpus (celeron)....It can take up to 3 minutes before switching if you are using all pools and -Auto_Coin feature. I can't fix that- New technology requires newer hardware.
-
 -GPUDevices parameter can help divide miner if you are using different model NVIDIA gpus. However stats are only recorded by whatever miner NVIDIA1 has open.
 
--Read benchmarking help file. MM.Hash will "turn off" algorithms and coins when it records 0 hashrate during benchmaking. It will also note when timeouts occurs in your backup folder. This is done due to the instability of auto-coin mining.
+-Read benchmarking help file. MM.Hash will "turn off" algorithms and coins when it records 0 hashrate during benchmarking after three failed attempts. It will also note when timeouts occurs in your backup folder. This is done due to the instability of auto-coin mining.
 
 -I provided individual device arguments for miners who have large rigs. If you are mining with 10+ gpus, you will likely have to use them instead of GPUDevices if you divide your rig. Older Miners such as Alexis,MSFT,krnlx will not do devices over 10. However, they will do ```GTX1080ti#1```. Claymore will require ```abcde``` for 10,11,12,13,14 gpus respectively. Again, only device group 1 will show on HiveOS.
 
--Donation is not 1.25% all the time. It is 1.25% daily. This means it switches to donation wallet for a 5 minute interval about every 6.5 hours. It should reset if it hasn't been used for longer than 24 hours.
-
--Nicehash and MiningPool hub are both supported. See arguments on how to add them to miner- MiningPool hub requires a username and workername. Nicehash requires their wallet, and I reccommend to use the -NiceHash_Fee argument.
+-Nicehash and MiningPool hub are both supported. See arguments on how to add them to miner- MiningPool hub requires a username and workername. Nicehash requires their wallet, and I reccommend to use the -NiceHash_Fee argument. MiningPoolHub is a PPLNS pool, meaning the most ideal strategy is to use MPH, and only MPH if you select them.
 
 -To view miners in background, simply open a new terminal and type:
 
 ```mine```
+
+To see your active miner programs and their details type:
+
+```active```
+
+To see your stats and its details type:
+
+```stats```
 
