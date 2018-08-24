@@ -10,7 +10,7 @@ It is simplistic in nature, but took time to code. The rules for the developer f
 
 4.) So for example: if the developer fee was 1%: Every 28800 seconds the miner will switch to the developer wallet for an interval period of 288 seconds. This would total to a 1% of all total time miner was running for that day was performed on the developer wallet.
 
-5.) To not interrupt your mining- I designed it so that it just doesn't shut down your current miner and switch with it hit that exact second figure as notated above. It waits until the next switch, and then performs the transition to the dev wallet. Because of this- There may be some slight deviation to the actual switch periods and total % in 24 hour period, but that deviation is marginal.
+5.) To not interrupt your mining- I designed it so that it just doesn't shut down your current miner and switch with it hit that exact second figure as notated above. It waits until the next switch, and then performs the transition to the dev wallet. Because of this- There may be some slight deviation to the actual switch periods and total % in 24 hour period, but that deviation is marginal. If anything, the deviation favors the user, not the developer.
 
 5.) All donation times are saved, so that miner does not 'gouge' your wallet every time you down your miner.
 
