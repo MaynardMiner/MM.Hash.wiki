@@ -6,11 +6,11 @@ Simple Install Instructions (HIVEOS):
 
 Use gparted to expand your HiveOS partition to maximum size. MM.Hash requires at least 1 gb of data extra to download all miner files, and store logs. gparted is very easy to use. Should take 30 seconds. Do not use gparted or attempt to install gparted in the initial loading screen. You have to righ click >>> terminal emulator and use that window.
 
-sudo apt-get install gparted
+```sudo apt-get install gparted```
 
 To Run:
 
-gparted
+```gparted```
 
 From there you utilize gparted to extend partition. It's fairly easy to do. I recommend 1-2 GB of extra space, but ideally just extend it the maximum amount allowed.
 
