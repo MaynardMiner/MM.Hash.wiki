@@ -1,5 +1,19 @@
 **Remote Install On Hive**
 
+**Prior to remote install, you must must extend HiveOS partition. To do so requires the use of an apt known as gparted.**
+
+Simple Install Instructions (HIVEOS):
+
+Use gparted to expand your HiveOS partition to maximum size. MM.Hash requires at least 1 gb of data extra to download all miner files, and store logs. gparted is very easy to use. Should take 30 seconds. Do not use gparted or attempt to install gparted in the initial loading screen. You have to righ click >>> terminal emulator and use that window.
+
+sudo apt-get install gparted
+
+To Run:
+
+gparted
+
+From there you utilize gparted to extend partition. It's fairly easy to do. I recommend 1-2 GB of extra space, but ideally just extend it the maximum amount allowed.
+
 This is an example of how to remote install/update miner. It is the fastest way to get going. Simply enter tar.gz file name from latest release. Then insert link for tar.gz. Lastly, your setup arguments go in the last box, labeled extra config arguments. After that, you are are good to go! See wiki on proper argument use. Here is a photo of setup:
 
 Coin/Wallet is irrelevant. You can basically enter whatever you want. Then navigate to custom miner:
