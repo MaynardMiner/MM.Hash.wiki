@@ -4,15 +4,7 @@
 
 Simple Install Instructions (HIVEOS):
 
-Use gparted to expand your HiveOS partition to maximum size. MM.Hash requires at least 1 gb of data extra to download all miner files, and store logs. gparted is very easy to use. Should take 30 seconds. Do not use gparted or attempt to install gparted in the initial loading screen. You have to righ click >>> terminal emulator and use that window.
-
-```sudo apt-get install gparted```
-
-To Run:
-
-```gparted```
-
-From there you utilize gparted to extend partition. It's fairly easy to do. I recommend 1-2 GB of extra space, but ideally just extend it the maximum amount allowed.
+Use ```disk-expand``` HiveOS utility to expand partition to maximum size. Ensure you have at least 1GB of free space. USB flash drives should be 3.0 or better.
 
 This is an example of how to remote install/update miner. It is the fastest way to get going. Simply enter tar.gz file name from latest release. Then insert link for tar.gz. Lastly, your setup arguments go in the last box, labeled extra config arguments. After that, you are are good to go! See wiki on proper argument use. Here is a photo of setup:
 
@@ -34,19 +26,13 @@ As of version 1.3.1, MM.Hash now installs and sets up and installs its own depen
 
 **Partition:**
 
-HiveOS partition is not large enough to use MM.Hash. You will have to extend the partition. MM.Hash uses roughly around 1gb of space when all miners are downloaded. Download and install a partition manager to modify the partition to extend it. I recommend using `gparted`
+HiveOS partition is not large enough to use MM.Hash. You will have to extend the partition. MM.Hash uses roughly around 1gb of space when all miners are downloaded. Download and install a partition manager to modify the partition to extend it.
 
-To install gparted:
-
-`sudo apt-get update`
-
-`sudo apt-get install gparted`
-
-Launching gparted is as simple as typing `gparted`. From there, there is a gui which is relatively easy to use. Select HiveOS partition, select the option to extend it. Then apply your changes.
+Use disk-expand HiveOS utility to expand partition to maximum size. Ensure you have at least 1GB of free space. USB flash drives should be 3.0 or better.
 
 **IMPORTANT NOTE**
 
-Be sure to NOT use initial emulator window to run apps like `gparted` and `apt` to install/update HiveOS. right click backdrop of HiveOS, and select "Terminal Emulator". Use this window, or you will get error messages involving the display (which is `screen`).
+Be sure to NOT use initial emulator window to run apps like `apt` to install/update HiveOS. right click backdrop of HiveOS, and select "Terminal Emulator". Use this window, or you will get error messages involving the display (which is `screen`).
 
 **Setup Dependencies**
 
