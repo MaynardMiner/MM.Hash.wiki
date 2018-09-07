@@ -11,7 +11,7 @@ Mano .97
 IFX .96 
 CRS .95 
 
-It selects Mano to be the most profitable choice to mine. However Lyra2v2 is supposedly rumored to be .98 So if I added Lyra2v2 to the GUI- it would be higher on the list that MANO. So I made it so that if you select -Favor_Coins -Yes it will remove Lyra2v2 or any other algorithms from the list that are valued above the coin that was selected so that MANO is on top. 
+It selects Mano to be the most profitable choice to mine. However Lyra2v2 is supposedly rumored to be .98 So if I added Lyra2v2 to the GUI- it would be higher on the list that MANO. So I made it so that if you select -Favor_Coins Yes it will remove Lyra2v2 or any other algorithms from the list that are valued above the coin that was selected so that MANO is on top. 
 
 But wait you say? Why is Lyra2v2 higher than than MANO? 
 
