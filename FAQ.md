@@ -26,7 +26,7 @@ There are lots of reasons why this can be the case: API calls at different times
 
 So miner is NOT dropping algorithms in profit calculation. It IS dropping algorithms on GUI display.
 
-By this logic, when slower price movement occurs- up to half of the algorithms can be removed from gui, if their initial price were very close to each.
+By this logic, when slower price movement occurs- up to half of the algorithms can be removed from gui, if their initial price were very close to each. Also by the same logic, if the algorithm price was recorded as being high, but then the coin pull the prices were all low (api pricing changed in between), even more than of the algorithms can be removed from list.
 
 **"Can I do Algorithm specific OC Settings?"**
 
