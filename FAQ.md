@@ -22,3 +22,9 @@ There are lots of reasons why this can be the case: API calls at different times
 So miner is NOT dropping algorithms in profit calculation. It IS dropping algorithms on GUI display.
 
 By this logic, when slower price movement occurs- up to half of the algorithms can be removed from gui, if their initial price were very close to each.
+
+**Can I do Algorithm specific OC Settings?**
+
+No, at this time you cannot. HiveOS website does not change algorithms fast enough to perform OC specific settings for individual algorithms. Feel free to contact Hive, and let them know that you wish site to change algorithms faster. It was working HiveOS 1.0, but has since changed since HiveOS 2.0.
+
+I am working on OC specific setting for algorithms by miner, but will not happen until API is finished, which is longer term project.
