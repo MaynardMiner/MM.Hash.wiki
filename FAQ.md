@@ -28,3 +28,7 @@ By this logic, when slower price movement occurs- up to half of the algorithms c
 No, at this time you cannot. HiveOS website does not change algorithms fast enough to perform OC specific settings for individual algorithms. Feel free to contact Hive, and let them know that you wish site to change algorithms faster. It was working HiveOS 1.0, but has since changed since HiveOS 2.0.
 
 I am working on OC specific setting for algorithms by miner, but will not happen until API is finished, which is longer term project.
+
+**"I am receiving out of memory error messages on miner. What does that mean?"**
+
+You are likely mining balloon, and it means just what it says- You likely do not have enough memory in your GPU or RAM. You can't attempt to enable swap files to help, but I do not recommend it.
