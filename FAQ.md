@@ -5,13 +5,17 @@ If you see algorithms disappear- This is why: Algorithm pricing is always valued
 So let's say this: 
 
 lyra2z = 1.00 a day on zergpool 
+
 lyra2v2 = .98 a day on zergpool 
 
 Miner selects lyra2z as the most profitable algorithm. It will notify you of this.
 
 It then downloads coin data:
+
 Mano .97 
+
 IFX .96 
+
 CRS .95 
 
 It selects Mano to be the most profitable choice to mine. However Lyra2v2 is supposedly rumored to be .98 So if I added Lyra2v2 to the GUI- it would be higher on the list that MANO. Because of this, I made it so that if you select -Favor_Coins Yes it will remove Lyra2v2 or any other algorithms from the list that are valued above the coin that was selected so that MANO is on top. 
