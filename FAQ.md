@@ -32,3 +32,9 @@ I am working on OC specific setting for algorithms by miner, but will not happen
 **"I am receiving out of memory error messages on miner. What does that mean?"**
 
 You are likely mining balloon, and it means just what it says- You likely do not have enough memory in your GPU or RAM. You can't attempt to enable swap files to help, but I do not recommend it.
+
+**"Why are MPH payouts so low?"**
+
+MPH is pplns. It is not Prop like all other pools. I have not implemented a feature to allow miner to stay on a block until it is found, because test results shows low profits. If your miner switches to MPH 3/4 of the way until block find, you just wasted your hashrate.
+
+MPH is more for single algorithm mining, if you wish to take advantage of one of the miners that is in MM.Hash, but not in HiveOS.
