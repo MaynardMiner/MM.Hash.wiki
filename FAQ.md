@@ -1,4 +1,4 @@
-"Why are algorithms disappearing from my screen?"
+**"Why are algorithms disappearing from my screen?"**
 
 If you see algorithms disappear- This is why: Algorithm pricing is always valued higher than coin pricing. Why that is the case, is an entirely different explanation, one that is a good question for the pools you are mining at, not me. My miner just pulls the stats they post from their api.
 
