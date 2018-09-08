@@ -36,7 +36,7 @@ I am working on OC specific setting for algorithms by miner, but will not happen
 
 **"I am receiving out of memory error messages on miner. What does that mean?"**
 
-You are likely mining balloon, and it means just what it says- You likely do not have enough memory in your GPU or RAM. You can't attempt to enable swap files to help, but I do not recommend it.
+You are likely mining balloon, and it means just what it says- You likely do not have enough memory in your GPU or RAM. You can attempt to enable swap files to help, but I do not recommend it.
 
 **"Why are MPH payouts so low?"**
 
