@@ -58,4 +58,8 @@ MPH is more for single algorithm mining, if you wish to take advantage of one of
 
 It usually means that a miner failed to download and extract itself, or you are out of disk space. Likely the latter if running on USB or HiveOS.
 
-Delete the Miner if it is in Bin folder, and delete the .zip file in the x64 folder, and restart MM.Hash. If it happens again, try downloading the miner manually from the link (located in Config > Update > [type]-linux/windows.txt) and see what you get doing so.
+Delete the Miner if it is in Bin folder, and delete the .zip file in the x64 folder, and restart MM.Hash. If it happens again, try downloading the miner manually from the link (located in Config > Update > [type]-linux/windows.txt) and see what you get doing so."
+
+**I have auto_coin set to yes, and added a coin pool. Why is MM.hash not switching to coins?**
+
+MM.Hash only switches to coins when the most profitable pool is a pool that is capable of mining via coin (mc= argument). It will display on the screen in magenta writing "Best Pool Is CoinPool" when this is the case.
