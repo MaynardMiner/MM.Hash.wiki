@@ -53,3 +53,9 @@ MPH is more for single algorithm mining, if you wish to take advantage of one of
 -modify miner file you wish to add to, adding that algorithm in the same convention of the other algorithms.
 
 -modify get-nvidia/amd/cpu with the new algorithm if it requires miner to change it (Example: for enemy miner "aergo":"aeriumx") in the same convention. Not needed if pool name of algorithm matches miner algorithm name.
+
+**"I am seeing an error message that MM.Hash failed to rename a miner...Or it says cannot find "Path_Old". What does this mean?"**
+
+It usually means that a miner failed to download and extract itself, or you are out of disk space. Likely the latter if running on USB or HiveOS.
+
+Delete the Miner if it is in Bin folder, and delete the .zip file in the x64 folder, and restart MM.Hash. If it happens again, try downloading the miner manually from the link (located in Config > Update > [type]-linux/windows.txt) and see what you get doing so.
